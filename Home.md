@@ -37,4 +37,5 @@ What could be a suitable name for your app?
 
 • “Ski Cheap Shop”
 
+![](https://github.com/Veacky/SkiCheapShop/blob/master/images/wiki/DBschema.jpg?raw=true)
 
